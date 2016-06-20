@@ -6,4 +6,14 @@ launched in 157 countries by the end of 2015. LTE protocol itself has entered a 
 To bridge this gap, herein, we design and implement a high fidelity network testbed for LTE cellar network called **LTE-EMU**, which is able to reproduce the end-to-end transmission characteristics observed on real LTE network.
 
 ## DESIGN OF LTE-EMU
-The testbed is a hybrid solution by combining methods of simulation and emulation. The wired link is simulated by NS-3 and the wireless last hop of the testbed is a private miniaturized LTE network emulated by a wide-band radio communication tester from [R&S](http://www.rohde-schwarz.com/) as the LTE-TDD Base Station Emulator.
+The testbed is a hybrid solution by combining methods of simulation and emulation. The wired link is simulated by NS-3 and the wireless last hop of the testbed is a private miniaturized LTE network emulated by a wide-band radio communication tester from [R&S](http://www.rohde-schwarz.com/) as the LTE-TDD Base Station Emulator(BSE).
+
+## SCENARIOS OF LTE-EMU
+Now LTE-EMU provides 5 typical scenarios including:
+* Indoor
+* Outdoor
+* Walking
+* Driving on Urban Road
+* Driving on Highway
+We collect the acutual end-to-end transmission characteristics of [ChinaUnicom](http://eng.chinaunicom.com/). Accordingly, for each typical real life scenes, there is a corresponding combination scheme of BSE parameters.
+Based on the BSE parameters, the transmission characteristic similarities between real LTE network and LTE-EMU are no less than 0.85.
