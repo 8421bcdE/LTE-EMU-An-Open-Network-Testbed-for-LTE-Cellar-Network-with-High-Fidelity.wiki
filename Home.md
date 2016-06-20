@@ -24,3 +24,7 @@ Based on the BSE parameters, the transmission characteristic similarities betwee
 LTE-EMU has been designed to be a referencable testbed to cooperate with other research groups to do wireless protocol and application evaluation and optimization. Open access to LTE-EMU requires several steps:
 
 1. Commit the server and client application with IP address as input and expected results as output.[Commit](duhaipeng@xjtu.edu.cn)
+2. We will run the test using the combinations of variables that represents the corresponding scenes of our LTE-Network and then report the outputs. 
+3. Further more, give us the transmission characteristics collected on your local LTE network and we
+will find the corresponding parameters and then carry out the experiments thus making the results more accordant with your actual situations. 
+4. In addition, new way of evaluating testbed fidelity is also accepted.
