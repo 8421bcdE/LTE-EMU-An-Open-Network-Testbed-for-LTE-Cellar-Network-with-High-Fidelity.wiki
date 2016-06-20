@@ -15,5 +15,8 @@ Now LTE-EMU provides 5 typical scenarios including:
 * Walking
 * Driving on Urban Road
 * Driving on Highway
+
 We collect the acutual end-to-end transmission characteristics of [ChinaUnicom](http://eng.chinaunicom.com/). Accordingly, for each typical real life scenes, there is a corresponding combination scheme of BSE parameters.
 Based on the BSE parameters, the transmission characteristic similarities between real LTE network and LTE-EMU are no less than 0.85.
+
+## OPEN ACCESS to LTE-EMU
