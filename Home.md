@@ -20,3 +20,7 @@ We collect the acutual end-to-end transmission characteristics of [ChinaUnicom](
 Based on the BSE parameters, the transmission characteristic similarities between real LTE network and LTE-EMU are no less than 0.85.
 
 ## OPEN ACCESS to LTE-EMU
+
+LTE-EMU has been designed to be a referencable testbed to cooperate with other research groups to do wireless protocol and application evaluation and optimization. Open access to LTE-EMU requires several steps:
+
+1. Commit the server and client application with IP address as input and expected results as output.[Commit](duhaipeng@xjtu.edu.cn)
